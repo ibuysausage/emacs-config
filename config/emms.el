@@ -9,6 +9,10 @@
 	(emms-playlist-buffer-name "*Music*")
 	:config
 	(emms-all)
-	(emms-add-directory-tree "~/Music"))
+	(emms-add-directory-tree "~/Music")
+	:bind
+	("C-c w m b" . emms-browser)
+	("C-c w m e" . emms)
+	("C-c w m p" . emms-play-playlist))
 
 ;;; emms.el ends here
