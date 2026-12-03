@@ -1,4 +1,4 @@
-;;; emms.el --- My Emacs Emms config
+;;; emms.el --- My Emacs Emms config  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 
