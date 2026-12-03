@@ -3,10 +3,12 @@
 ;;; Code:
 
 (use-package emms
-	:init
-	(setq emms-player-list '(emms-player-mpv))
-	(setq emms-info-functions '(emms-info-native))
+	:custom
+	(emms-player-list '(emms-player-mpv))
+	(emms-info-functions '(emms-info-native))
+	(emms-playlist-buffer-name "*Music*")
 	:config
-	(emms-all))
+	(emms-all)
+	(emms-add-directory-tree "~/Music"))
 
 ;;; emms.el ends here
