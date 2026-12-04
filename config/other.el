@@ -28,4 +28,9 @@
   (setq auto-package-update-delete-old-versions t)
   (auto-package-update-maybe))
 
+;; envrc
+(use-package envrc
+	:hook
+	(after-init . envrc-global-mode))
+
 ;;; other.el ends here
