@@ -31,6 +31,8 @@
 ;; (add-to-list 'default-frame-alist '(alpha-background . 85))
 
 ;; Catppuccin is best theme
+;; Batppuccin is opiniated a bit, but it fixes some things
+;; that are wrong with the offical catppuccin theme
 (use-package batppuccin
 	:config
 	(load-theme 'batppuccin-mocha t))
