@@ -33,9 +33,15 @@
 ;; Catppuccin is best theme
 ;; Batppuccin is opiniated a bit, but it fixes some things
 ;; that are wrong with the offical catppuccin theme
-(use-package batppuccin
+(use-package batppuccin)
+(use-package molokai-theme
 	:config
-	(load-theme 'batppuccin-mocha t))
+	(setq molokai-theme-kit t))
+
+;; Batppuccin hurts my eyes in the terminal
+(if (display-graphic-p)
+    (load-theme 'batppuccin-mocha t)
+  (load-theme 'molokai t))
 
 ;; Smooth scrolling
 (setq scroll-conservatively 10
